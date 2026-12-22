@@ -5,7 +5,6 @@
 ## Скиллы
 
 - [Comfortclinic_Checkup.md](./Comfortclinic_Checkup.md) — тиражирование редактируемых Zero Block карточек чекапов, обновление контента, проверка и публикация.
-- [Tilda_Vibe_Block.md](./Tilda_Vibe_Block.md) — создание и редактирование вайб-блоков с нативными настройками контента и стиля.
 
 ## Как подключиться к Tilda MCP из ChatGPT
 
